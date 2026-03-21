@@ -8,7 +8,8 @@ class KVCache:
                  head_dim: int,
                  max_seq_len: int,
                  dtype: torch.Tensor,
-                 device: str) -> None:
+                 device: str
+        ) -> None:
         
         '''
         Description: 
